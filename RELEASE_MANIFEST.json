@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "fm_glunet_model.pth",
+      "run": "fm_glunet",
+      "sha256": "78ddb9552f5cf5b14ca990194884517b66f94aa8be957d9174e812b2def02720",
+      "mb": 5.9
+    }
+  ]
+}

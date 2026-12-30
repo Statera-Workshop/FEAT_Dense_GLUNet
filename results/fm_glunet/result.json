@@ -1,0 +1,31 @@
+{
+  "model": "fm_glunet",
+  "group": "FEAT",
+  "stage": "S-train",
+  "metric": "PCK_3px",
+  "value": 0.9983635544776917,
+  "baseline": 0.04376717284321785,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2438
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 09:52:28",
+  "extra": {
+    "params": 1454726,
+    "data": "KITTI Object images, synthetic homographies",
+    "light_reimplementation": true,
+    "seed": 777,
+    "bs": 8,
+    "simple_reference": 0.04376717284321785,
+    "train_min": 7.7,
+    "peak_vram_gb": 1.32,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 5.547016497651736,
+  "last10_loss": 0.38847607334454853,
+  "steps": 6000,
+  "gpu_h": 0.129,
+  "end": "2026-12-30 10:00:12"
+}
