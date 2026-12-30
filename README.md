@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| GLU-Net | `representation.local_feature_matching` | supervised (synthetic homographies) | from_scratch, S budget | pass | 0.998 | 3 / 3 |
+| GLU-Net | `representation.local_feature_matching` | supervised (synthetic homographies) | from_scratch, S budget | pass | 0.998 | 5 / 5 |
 
 ## Method
 
@@ -31,8 +31,10 @@ Value: share of co-visible points with a flow error of at most 3 px.
 | 777 | `fm_glunet` | 0.998 | 0.044 | 0.244 | 5.547 -> 0.388 | pass |
 | 778 | `fm_glunet_s778` | 0.998 | 0.044 | 0.244 | 5.687 -> 0.420 | pass |
 | 779 | `fm_glunet_s779` | 0.998 | 0.044 | 0.244 | 5.458 -> 0.382 | pass |
+| 780 | `fm_glunet_s780` | 0.998 | 0.044 | 0.244 | 5.543 -> 0.415 | pass |
+| 781 | `fm_glunet_s781` | 0.998 | 0.044 | 0.244 | 5.677 -> 0.408 | pass |
 
-All 3 finished seeds: mean 0.998, range 0.998 - 0.998 (failed runs included).
+All 5 finished seeds: mean 0.998, range 0.998 - 0.998 (failed runs included).
 
 ![training loss](curve.png)
 
